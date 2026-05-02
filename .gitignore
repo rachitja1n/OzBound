@@ -1,0 +1,12 @@
+# Security: This is the most important line!
+**/local.properties
+
+# Android/Gradle build files
+.gradle/
+**/build/
+captures/
+
+# IDE files
+.idea/
+*.iml
+local.properties
